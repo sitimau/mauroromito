@@ -2,6 +2,7 @@
 <html lang="it"><head><meta charset="utf-8"><title>Mauro Romito, artista visivo e performer</title>
 <meta name="description" content="Mauro Romito, artista visivo e performer. Performance, video, fotografia e installazioni.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://www.mauroromito.com/"><link rel="alternate" hreflang="it" href="https://www.mauroromito.com/"><link rel="alternate" hreflang="en" href="https://www.mauroromito.com/en/"><link rel="alternate" hreflang="x-default" href="https://www.mauroromito.com/en/">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600&display=swap">
 <style>
@@ -26,7 +27,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:4px;b
 .mv .pan img{width:max(100vw,150vh);width:max(100vw,150svh);transform:translate3d(calc((100vw - max(100vw,150vh))*(.12 + var(--p,0)*.62)),0,0) scale(calc(1.14 - var(--p,0)*.14));transform-origin:50% 40%;will-change:transform}
 .end{z-index:2}.end p{margin:14px 0 20px;font-size:19px;max-width:34ch}
 </style>
-<header class="top"><a href="#inizio">Mauro Romito</a><nav aria-label="Principale"><a href="#opere">Opere</a><a href="#bio">Bio</a><a href="#contatti">Contatti</a></nav></header>
+<header class="top"><a href="#inizio">Mauro Romito</a><nav aria-label="Principale"><a href="#opere">Opere</a><a href="#bio">Bio</a><a href="#contatti">Contatti</a><a class="lg" href="en/" hreflang="en" lang="en" aria-label="English">EN</a></nav></header>
 <main>
 <div id="sky"></div><div id="mis" aria-hidden="true"></div><section class="pin" id="inizio" style="--h:240vh"><div class="stage"><div class="full pan shade"><img src="img/cielo.jpg" alt="Mauro Romito, elegante e scalzo, sospeso sopra un tavolo nel cielo" width="1900" height="1900" fetchpriority="high"></div>
 <div class="cap apre" data-a="-1" data-b="2"><h1>Mauro Romito</h1><p>Artista visivo e performer</p></div><p class="cap hint" data-a="-1" data-b=".03">Scorri o tocca</p></div></section>
@@ -118,6 +119,7 @@ input,select,textarea{background:#fff;color:#111111;border-color:#11111180}input
 .mv #say,.mv .split .cap,.mv .street .cap,.pin.white,.pin.white .tt{color:#111}.split .cap .go,.street .cap .go,.pin.white .go{background:#111;color:#fff}.split .cap .go+.go,.street .cap .go+.go{background:#ececec;color:#111}.bars i{background:#111}.type::after{background:currentColor}
 .top.ink{color:#111}.pin a:focus-visible{outline-color:#111}#ctl button{box-shadow:0 0 0 1px #0002,0 4px 18px #0003}
 /* ultima versione */
+.top .lg{opacity:.75}@media(max-width:380px){.top nav{gap:14px}}
 .lk{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:2px}.lk a{display:inline-flex;align-items:center;min-height:32px;font-size:15px;color:#5c5c5c;text-decoration:underline;text-decoration-color:#0003;text-underline-offset:4px}.lk a:hover{color:#111;text-decoration-color:#111}.lk .ex{font-size:15px}
 .cvp dl div{grid-template-columns:92px minmax(0,1fr)!important;gap:0 14px}.cvp dt{white-space:nowrap}
 .lungo{display:none!important}@media(orientation:portrait){.mv .two.intero:not(.fit) .lungo{display:block!important;position:absolute;inset:0;object-position:50% 36%;transform:scale(calc(1.16 - var(--p,0)*.16))}}
@@ -267,4 +269,4 @@ const route=()=>{const h=location.hash.slice(1),to=!!id('a-'+h);if(!to&&!solo)re
 swap(h)};
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 addEventListener('hashchange',route);if(!mv)addEventListener('scroll',bar,{passive:true});route();ready=true;
-}</script></body></html>
+}</script><script>document.querySelector(".lg").addEventListener("click",function(){this.href=this.getAttribute("href").split("#")[0]+(document.documentElement.classList.contains("solo")?location.hash:"")})</script></body></html>
